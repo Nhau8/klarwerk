@@ -8,13 +8,12 @@
 <meta property="og:title" content="Klarwerk Qualitätsberatung – Qualitätsmanagement, das in der Produktion funktioniert">
 <meta property="og:description" content="Einführung, Optimierung und Weiterentwicklung Ihres Qualitätsmanagementsystems nach DIN EN ISO 9001.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e5a52'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111111'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#edf1f2;--surf:#fff;--ink:#12262b;--mut:#54666b;--line:#c9d3d6;--pri:#0e5a52;--pri-t:#fff;--acc:#e9a21b;--soft:#dbe8e6;
+:root{--hd:#111111;--hdt:#fff;--hdm:#b8b8b8;--hdacc:#ffffff;--bg:#dcdcdc;--surf:#fff;--ink:#111111;--mut:#4d4d4d;--line:#c2c2c2;--pri:#1a1a1a;--pri-t:#fff;--acc:#8c8c8c;--soft:#ececec;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e191c;--surf:#16262a;--ink:#e6eeee;--mut:#9db0b3;--line:#2c4247;--pri:#5cc2b3;--pri-t:#08201d;--soft:#1d3a38;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0e191c;--surf:#16262a;--ink:#e6eeee;--mut:#9db0b3;--line:#2c4247;--pri:#5cc2b3;--pri-t:#08201d;--soft:#1d3a38;color-scheme:dark}
+:root[data-theme="dark"]{--hd:#000000;--acc:#b0b0b0;--bg:#0d0d0d;--surf:#181818;--ink:#eeeeee;--mut:#a0a0a0;--line:#2e2e2e;--pri:#e6e6e6;--pri-t:#0d0d0d;--soft:#222222;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
@@ -57,7 +56,7 @@ aside ul{margin:0;padding-left:20px}aside li{margin:6px 0}
 .row{display:grid;grid-template-columns:90px 1fr;gap:12px;align-items:center;margin:12px 0;font-size:15px}
 .track{position:relative;height:44px;background:var(--bg);border-radius:3px}
 .fill{height:100%;border-radius:3px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;font:800 20px "Bricolage Grotesque",sans-serif;transition:width 1s ease}
-.f1{background:var(--acc);color:#1b1300;width:0}.f2{background:var(--pri);color:var(--pri-t);width:0}
+.f1{background:var(--acc);color:#111111;width:0}.f2{background:var(--pri);color:var(--pri-t);width:0}
 .go .f1{width:100%}.go .f2{width:32%}
 .tl{position:absolute;top:-6px;bottom:-6px;left:40%;border-left:2px dashed var(--ink)}
 .tlt{font-size:13px;color:var(--mut);margin:6px 0 0 calc(90px + 12px)}
@@ -95,6 +94,16 @@ a.svc:hover{border-top-color:var(--acc)}
 .stp{list-style:none;counter-reset:q;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.stp li{counter-increment:q;background:var(--surf);border:1px solid var(--line);border-radius:4px;padding:16px}.stp li::before{content:counter(q);display:flex;width:30px;height:30px;border-radius:50%;background:var(--pri);color:var(--pri-t);align-items:center;justify-content:center;font:700 16px "Bricolage Grotesque",sans-serif;margin-bottom:10px}.stp b{display:block;font-size:16px;margin-bottom:4px;font-weight:500}.stp span{font-size:15px;color:var(--mut)}
 @media(max-width:900px){.sv,.sv.w2{grid-template-columns:1fr 1fr}.stp{grid-template-columns:1fr 1fr}.pr{grid-template-columns:1fr}}
 @media(max-width:560px){.sv,.sv.w2,.stp{grid-template-columns:1fr}.cta.o{margin-left:0;margin-top:12px}}
+
+header{background:var(--hd);border-color:rgba(255,255,255,.08)}
+body::before{background:var(--hd)}
+.brand>span{color:#fff}.brand>span>span{color:var(--hdacc)}.brand .lg{color:var(--hdacc)}.brand .lg path{stroke:var(--hd)!important}
+.bar small{color:var(--hdm)}
+nav a,nav a i{color:var(--hdm)}
+nav a:hover{color:#fff}
+nav a[aria-current=page]{color:#fff;border-color:var(--hdacc);background:rgba(255,255,255,.07)}
+.res{background:var(--pri)}
+h1,h2,h3{color:var(--ink)}
 </style>
 </head>
 <body>
